@@ -1,0 +1,237 @@
+.page {
+    min-height: 100vh;
+    padding: var(--space-6);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.notFound {
+    text-align: center;
+    padding: var(--space-20) 0;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+    margin: var(--space-6) 0 var(--space-8);
+}
+
+.heroIcon {
+    font-size: 4rem;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(54, 217, 255, 0.08);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-2xl);
+    flex-shrink: 0;
+}
+
+.metaRow {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-2);
+}
+
+.duration {
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+}
+
+.hero h1 {
+    margin-bottom: var(--space-1);
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 1.0625rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: var(--space-8);
+}
+
+.section {
+    margin-bottom: var(--space-6);
+}
+
+.section h4 {
+    margin-bottom: var(--space-3);
+    color: var(--text-primary);
+}
+
+.section p {
+    line-height: 1.7;
+}
+
+.objectiveList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.objectiveList li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.checkIcon {
+    color: var(--accent-primary);
+    font-size: 0.75rem;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.stepsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.stepPreview {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+}
+
+.stepNum {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(54, 217, 255, 0.1);
+    color: var(--accent-primary);
+    border-radius: var(--radius-full);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.stepTitle {
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.safetyTag {
+    display: inline-block;
+    font-size: 0.6875rem;
+    color: var(--danger);
+    margin-left: var(--space-2);
+    font-weight: 600;
+}
+
+.warningCard {
+    background: rgba(255, 77, 106, 0.06);
+    border: 1px solid rgba(255, 77, 106, 0.2);
+    border-radius: var(--radius-xl);
+    padding: var(--space-5);
+    margin-bottom: var(--space-6);
+}
+
+.warningCard h4 {
+    color: var(--danger);
+    margin-bottom: var(--space-3);
+}
+
+.warningList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.warningList li {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    padding-left: var(--space-4);
+    position: relative;
+    line-height: 1.5;
+}
+
+.warningList li::before {
+    content: '•';
+    color: var(--danger);
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+}
+
+.prereqList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.prereqList li {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    padding-left: var(--space-4);
+    position: relative;
+}
+
+.prereqList li::before {
+    content: '→';
+    color: var(--accent-secondary);
+    position: absolute;
+    left: 0;
+}
+
+.conceptTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.startBtn {
+    width: 100%;
+    font-size: 1.125rem;
+    padding: var(--space-5) var(--space-8);
+    margin-top: var(--space-2);
+}
+
+.startIcon {
+    font-size: 1.25rem;
+}
+
+.startNote {
+    text-align: center;
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+    margin-top: var(--space-2);
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .metaRow {
+        justify-content: center;
+    }
+}

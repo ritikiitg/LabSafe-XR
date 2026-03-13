@@ -1,0 +1,7 @@
+LabSafe XR
+Track: XR in education
+Problem: Students make avoidable mistakes in chemistry/engineering labs.
+Solution: XR lab rehearsal with AI hazard detection and step-by-step safety coaching.
+MVP: 2 lab workflows, hazard prompts, completion scoring.
+Core concept: Prevents real accidents, strong educational value, compelling before/after demo.
+

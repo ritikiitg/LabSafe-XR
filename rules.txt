@@ -1,0 +1,21 @@
+Hosted by the Cambridge Educational Technology Association, the Applied AI x XR Hackathon, Cambridge RealityX, will be held at the University of Cambridge. We focus on building real-world solutions, not just demos.
+
+This hackathon is open to all disciplines. Whether you come from technology, education, healthcare, art, business, or the humanities, you are welcome to participate. We strongly believe the best innovation comes from interdisciplinary collaboration and practical application.
+
+Challenge Tracks:
+
+Applications of XR in education
+Applications of XR in healthcare
+Applications of XR in social media
+Applications of XR in immersive business
+Applications of XR in art and design
+
+
+Each team must submit the following:
+
+Project name and direction: clearly explain the challenge your project aims to solve.
+Brief description: summarize the problem you are addressing and your proposed solution in no more than 300 words.
+Demo video: a 2-3 minute video demonstrating your project, submitted as a YouTube or Vimeo link.
+Presentation document: your presentation deck in PDF format or as a shareable link.
+GitHub or project link: your code repository or a link to your working prototype.
+Team members: all team members and their roles must be listed on Devpost.
